@@ -1,0 +1,10 @@
+name|description|type|effect value|cost|potion type
+Lesser Health Potion|Restore HP by 10|P|10|25|H
+Greater Health Potion|Restore HP by 25|P|25|50|H
+Lesser Stamina Potion|Restore stamina by 10|P|10|25|S
+Greater Stamina Potion|Restore stamina by 25|P|25|50|S
+Cleansing Potion|Cleanse player of either Disease or Poison|P|0|150|C
+Greater Rejuvenation Potion|Restore HP by 25 and stamina by 25|P|25|100|B
+Lesser Rejuvenation Potion|Restore HP by 10 and stamina by 10|P|10|50|B
+Minor Strength Potion|Permanently increase weapon damage by 2|P|2|50|D
+Major Strength Potion|Permanently increase weapon damage by 5|P|5|75|D
