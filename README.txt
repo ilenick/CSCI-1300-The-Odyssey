@@ -18,5 +18,4 @@ Date: Apr 25, 2024
 ABOUT THIS PROJECT
 ------------------------
 Don't type anything that you aren't supposed to because it will likely break the code. 
-2 Player game across the Aegaen sea to Ithaca. You can pick between many mythological characters, Colin West from PHYS 1120
-and Daniel Bolton from PHYS 1110. The enemies are also mythological characters and also Silva Chang from APPM 1360. Enjoy.
+2 Player game across the Aegaen sea to Ithaca.
